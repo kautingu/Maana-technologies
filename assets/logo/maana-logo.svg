@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 230" role="img" aria-labelledby="title desc">
+<title id="title">Maana Technologies</title><desc id="desc">Geometric black and burgundy MA symbol, Maana Technologies wordmark and tagline.</desc>
+<g transform="translate(12 25)">
+  <path d="M8 150 91 17h72L80 150Z" fill="#111114"/>
+  <path d="M105 150 188 17h49l83 133h-76l-32-52-32 52Z" fill="#8D1838"/>
+  <rect x="329" y="0" width="5" height="158" rx="2.5" fill="#8D1838"/>
+  <text x="368" y="91" font-family="Montserrat,Arial,sans-serif" font-size="91" font-weight="750" letter-spacing="2" fill="#111114">MAANA</text>
+  <text x="370" y="143" font-family="Montserrat,Arial,sans-serif" font-size="37" font-weight="600" letter-spacing="13" fill="#8D1838">TECHNOLOGIES</text>
+  <text x="368" y="199" font-family="Arial,sans-serif" font-size="28" font-style="italic" letter-spacing="1.2" fill="#111114">Intelligent solutions. Wherever you are.</text>
+</g></svg>
